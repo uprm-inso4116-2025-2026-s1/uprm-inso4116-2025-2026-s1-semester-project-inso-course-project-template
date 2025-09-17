@@ -1,0 +1,54 @@
+=== 3.2 Validation and Verification (V&V)
+
+==== Objective
+The purpose of this subsection is to clearly describe how validation and verification (V&V) are carried out in the project.  
+While the *descriptive parts* (Chapter 2) and the *conceptual analysis* (Section 3.1) provided the foundation, V&V ensures that the resulting concepts, requirements, and design decisions are not only internally consistent but also aligned with real-world stakeholder needs.  
+
+This subsection therefore answers two key questions:  
+1. *Are we building the right thing?* (Validation)  
+2. *Are we building it right?* (Verification)  
+
+==== Validation Strategy
+Validation refers to the process of ensuring that the documented domain concepts and requirements reflect the actual needs of the stakeholders and the real-world environment.  
+To achieve this, several techniques were applied:  
+
+- **Stakeholder reviews**: Draft requirements and domain models were presented to stakeholders for feedback and correction.  
+- **Expert interviews**: Subject-matter experts were consulted to confirm terminology and domain relationships.  
+- **Feedback sessions**: Early diagrams, mockups, and narratives were shared with potential users to gather practical feedback.  
+- **Collaborative workshops**: Requirements were refined in interactive workshops, which helped to resolve ambiguities and align perspectives.  
+
+*Evidence collected*: meeting notes, annotated diagrams from review sessions, and written feedback from stakeholders.  
+
+==== Verification Strategy
+Verification addresses the internal quality of the documentation and models, ensuring they are correct, consistent, and free from contradictions.  
+The following methods were systematically applied:  
+
+- **Walkthroughs**: Team members performed guided walkthroughs of domain concepts and requirements.  
+- **Peer reviews**: Each document section was reviewed by at least one other team member for clarity and accuracy.  
+- **Consistency checks**: Requirements were cross-checked against project goals to avoid mismatches.  
+- **Checklists**: A predefined checklist was used to verify completeness, absence of redundancy, and overall coherence.  
+
+*Evidence collected*: peer review reports, completed checklists, and summaries of walkthrough sessions.  
+
+==== Specific Techniques Used
+In addition to generic strategies, specific techniques were employed:  
+
+- **Prototypes and mockups**: Early prototypes validated user flows and usability concerns.  
+- **Scenario walkthroughs**: Narrative use cases were “played through” with stakeholders to validate completeness.  
+- **Preliminary test cases**: Draft test cases were derived from requirements, ensuring they are verifiable.  
+- **Traceability matrices**: A mapping between requirements, concepts, and design ensured that nothing was lost in translation.  
+
+==== Linking V&V to Project Subsections
+V&V activities are not isolated; they are integrated into the documentation flow:  
+
+- *Terminology (Sections 2.1 and 3.1)*: validated with experts, verified for consistency.  
+- *Requirements (Section 2.2)*: validated through stakeholder reviews, verified against project goals.  
+- *Implementation fragments (Section 2.3)*: verified using draft test cases and validated through prototype demonstrations.  
+
+==== Success Criteria
+The V&V process is considered successful if:  
+- Validation activities with stakeholders are properly documented.  
+- Verification activities demonstrate internal consistency and correctness.  
+- Requirements, domain concepts, and design decisions are traceable to project goals.  
+- This subsection is free of redundancy, consistent in style, and complements the conceptual analysis of Section 3.1.  
+
