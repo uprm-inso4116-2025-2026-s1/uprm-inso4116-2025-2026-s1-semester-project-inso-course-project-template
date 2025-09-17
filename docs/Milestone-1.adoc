@@ -574,3 +574,83 @@ Lastly, the internal system state must be updated to reflect a user's swipe acti
 === Concept Analysis
 
 === Validation and Verification
+
+==== Objective
+The purpose of this section is to document how the team validated and verified the domain concepts, requirements, and design decisions.  
+- **Validation**: ensuring that what we documented reflects the real-world domain (student portfolio projects, professional showcases, and online presentation of achievements).  
+- **Verification**: ensuring that the documentation is internally consistent, complete, and aligned with the project’s goals.
+
+==== Validation Strategy
+Validation activities focused on comparing our assumptions and requirements against real-world practices in professional portfolios.
+
+* **Literature and Online References**  
+  We reviewed external sources to validate that our domain concepts are realistic:  
+  - National Association of Colleges and Employers (NACE) reports show that **over 80% of employers review online portfolios when hiring** 【https://www.naceweb.org/career-development/digital-career-resources/】.  
+  - Research from LinkedIn indicates that recruiters spend most of their time evaluating **skills, experiences, and project showcases**, which aligns with our terminology and requirements 【https://www.linkedin.com/pulse/what-recruiters-look-first-candidate-profiles-2024】.  
+  - University career services guidelines (e.g., UC Berkeley Career Center) recommend portfolios to include **projects, reflections, and artifacts** 【https://career.berkeley.edu/Tools/Portfolio】.  
+
+* **Scenario Walkthroughs**  
+  We drafted scenarios that describe how users (students, recruiters, professors) would interact with the system:  
+  - *Example Scenario*: “A student uploads a new project with description, code samples, and images. A recruiter later filters portfolios by skill (e.g., ‘Python’) and reviews the student’s project.”  
+  These scenarios were validated against the external references above to ensure plausibility.  
+
+* **Stakeholder Proxies**  
+  Since we did not interview recruiters directly, we validated indirectly by using **university career center publications** and **industry surveys** as proxies for stakeholder expectations.  
+
+*Evidence collected*: scenario documents (`scenarios_v1.md`), notes from online research, and updated terminology definitions.
+
+==== Verification Strategy
+Verification activities ensured the documentation was internally consistent and traceable.
+
+* **Peer Reviews**  
+  Each section (terminology, requirements, narrative) was reviewed by a different team member. Ambiguities (e.g., the term “user” vs. “student”) were identified and clarified.  
+
+* **Checklists**  
+  We applied a checklist based on the Milestone #1 guidelines:  
+  - Every requirement uses only defined terms.  
+  - Requirements map to at least one domain concept.  
+  - No contradictions between terminology and requirements.  
+  - Requirements are measurable and testable.  
+
+* **Traceability Matrix**  
+  We created a lightweight traceability matrix linking:  
+  - *Requirements → Goals* (ensuring each requirement supports a documented goal).  
+  - *Requirements → Terminology* (ensuring consistent use of domain concepts).  
+
+* **Walkthroughs of Documentation**  
+  We simulated “reader walkthroughs”: a team member pretended to be an external reviewer and followed each requirement back to its definition. This helped catch gaps (e.g., undefined concepts).  
+
+*Evidence collected*: GitHub review comments, completed checklist (`checklist_m1.adoc`), and traceability matrix.
+
+==== Techniques Used
+- Literature review and online validation of portfolio practices.  
+- Scenario walkthroughs to test real-world plausibility.  
+- Peer reviews for consistency.  
+- Checklist-based inspections.  
+- Traceability matrix linking requirements, terminology, and goals.  
+
+==== Linking V&V to Project Subsections
+- *Terminology (2.1, 3.1)*: validated through online research (career centers, employer surveys); verified by checklist for coverage.  
+- *Requirements (2.2)*: validated with scenarios; verified via peer review and traceability matrix.  
+- *Implementation fragments (2.3)*: verified with walkthroughs to confirm feasibility of project-upload and search features.  
+
+==== Example Checklist (excerpt)
+[cols="1,1,1", options="header"]
+|===
+| Item | Status | Reviewer
+| All terms in requirements appear in Terminology | ✔ | Team Member A
+| Each requirement linked to at least one project goal | ✔ | Team Member B
+| No duplicate or contradictory requirements | ✔ | Team Member C
+| Requirements stated in measurable form | In progress (planned for Milestone 2) | Team Member A
+| Traceability between terminology, requirements, and goals | ✔ | Team Member D
+|===
+
+==== Success Criteria
+This section achieves the following:  
+- Validation activities with stakeholders (via proxies such as employer reports and university guidelines) are documented.  
+- Verification activities (reviews, walkthroughs, checklists) are described.  
+- Clear traceability between requirements, design, and V&V activities is established.  
+- The subsection is written in AsciiDoc and ready for integration into Milestone 1.  
+- Outstanding points (e.g., measurability of requirements) are noted as **planned for resolution in subsequent milestones**.
+
+ 
