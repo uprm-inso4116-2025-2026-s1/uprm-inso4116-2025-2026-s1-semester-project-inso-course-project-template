@@ -641,7 +641,6 @@ Lastly, the internal system state must be updated to reflect a user's swipe acti
 
 
 ==== Machine Requirements
-==== 2.2.5 Machine Requirements
 
 This section specifies the hardware, software, and environmental requirements to develop, test, and deploy the Professional Portfolio application. These requirements are tailored to the technologies chosen for the project: Flutter/Dart for the mobile frontend, cloud services (Firebase, AWS, or Azure) for backend support, and SQLite for local storage.
 
