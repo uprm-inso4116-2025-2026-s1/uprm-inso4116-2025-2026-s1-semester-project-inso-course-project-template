@@ -1,0 +1,12 @@
+= Hand Me Down Clothing Documentation
+:doctype: book
+:imagesdir: ./images
+:toc:
+
+include::sections/section1/section.adoc[]
+
+include::sections/section2/section.adoc[]
+
+include::sections/section3/section.adoc[]
+
+include::sections/logbook.adoc[]
