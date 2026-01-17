@@ -1,0 +1,132 @@
+=== *2.1.5 — Events, Actions, and Behaviors*
+
+This section contains only **events**, **actions**, and the **behaviors** they compose.  
+Entities, repositories, or structural concepts appear elsewhere and are not repeated here.
+
+---
+
+==== Events
+Domain **events** are instantaneous occurrences that record that something of significance has happened in the domain.
+
+*Listing Published*::  
+Occurs at the moment a seller makes an item publicly visible.
+
+*Interest Expressed*::  
+Occurs when a buyer signals interest in a listing.  
+This marks the moment the *expression* of interest happens; the corresponding entity is handled elsewhere.
+
+*Listing Updated*::  
+Occurs when visible listing attributes (images, title, condition, category, etc.) are modified.
+
+*Listing Closed*::  
+Occurs when a seller marks a listing as terminal (sold, donated, or retracted).
+
+---
+
+==== Actions
+Domain **actions** are deliberate operations performed by actors that may trigger events.
+
+*Publish Item*::  
+A seller provides the information required to make an item visible.  
+_Triggers:_ **Listing Published**
+
+*Browse*::  
+A buyer inspects available listings, optionally using filters.  
+_Triggers:_ none; browsing is a pure query.
+
+*Express Interest*::  
+A buyer initiates contact or signals desire to acquire a listing.  
+_Triggers:_ **Interest Expressed**
+
+*Update Listing*::  
+A seller modifies previously posted information.  
+_Triggers:_ **Listing Updated**
+
+*Close Listing*::  
+A seller marks the listing as no longer available after an exchange or a withdrawal.  
+_Triggers:_ **Listing Closed**
+
+---
+
+==== Behaviors
+A **behavior** is a recurring pattern consisting of a sequence of actions and the events they produce.  
+Behaviors arise across many instances of the domain and capture the characteristic rhythm of interactions.
+
+---
+
+===== 1. Listing Lifecycle Behavior
+A recurring pattern describing how an item becomes visible, may be refined, and eventually leaves active circulation.
+
+[cols="1,3"]
+|===
+| *Trigger* | A seller decides to make an item available.
+| *Actors*  | Seller (primary)
+| *Sequence* |
+- Publish Item → *Listing Published*  
+- (optional) Update Listing → *Listing Updated*  
+- Close Listing → *Listing Closed*
+| *Pattern* | Items cycle through visibility: made available → possibly refined → made unavailable.  
+This cycle may **repeat**: items may re-enter visibility after a period of dormant storage.
+|===
+
+---
+
+===== 2. Discovery Behavior
+The recurring pattern by which buyers locate items.
+
+[cols="1,3"]
+|===
+| *Trigger* | Buyer searches intentionally or browses casually.
+| *Actors*  | Buyer (primary)
+| *Sequence* |
+- Browse  
+- (optional) apply filters or text queries  
+_No event is generated until interest is expressed._
+| *Pattern* | Opportunistic scanning of available items during brief time windows.
+|===
+
+---
+
+===== 3. Interest and Contact Behavior
+The interaction pattern when a buyer wishes to proceed toward acquiring an item.
+
+[cols="1,3"]
+|===
+| *Trigger* | Buyer identifies a listing of interest.
+| *Actors*  | Buyer (primary), Seller (respondent)
+| *Sequence* |
+- Express Interest → *Interest Expressed*  
+- Seller provides clarification or confirmation
+| *Pattern* | Short informal exchanges that establish availability and next steps.
+|===
+
+---
+
+===== 4. Offline Exchange Behavior
+The culminating real-world interaction where the item changes possession.
+
+[cols="1,3"]
+|===
+| *Trigger* | Buyer and seller agree on meeting arrangements.
+| *Actors*  | Buyer and Seller
+| *Sequence* |
+- Coordinate meeting place and time  
+- Physical handoff  
+- Seller performs Close Listing → *Listing Closed*
+| *Pattern* | Face-to-face exchanges in familiar semi-public areas; payment or donation are informal.
+|===
+
+---
+
+===== 5. Post-Exchange Feedback Behavior
+Reputation-related actions occurring after the exchange.
+
+[cols="1,3"]
+|===
+| *Trigger* | Listing has been closed following an exchange.
+| *Actors*  | Buyer (primary)
+| *Sequence* |
+- Buyer optionally provides feedback or a review through supported channels  
+(No required event; feedback patterns vary)
+| *Pattern* | Positive interactions are acknowledged publicly; negative ones are avoided or reported informally.
+|===

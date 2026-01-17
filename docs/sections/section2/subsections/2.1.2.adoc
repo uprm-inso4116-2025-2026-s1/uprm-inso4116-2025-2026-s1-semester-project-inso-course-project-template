@@ -1,0 +1,28 @@
+=== *2.1.2 - Terminology*
+
+The following terminology consolidates entities, events, functions, and behaviors in the domain.  
+Each entry specifies the type of concept it represents and the phase in which it is introduced  
+(domain, requirements, design, implementation). This approach avoids circular definitions and  
+ensures alignment with both domain knowledge and system concerns.
+
+[cols="^,^,^,3", options="header", align=center]
+|===
+| Term | Concept Type | Phase Introduced | Definition / Notes
+| User | Entity | Domain | A person who interacts with the platform that can assume the role of a Seller or Buyer.
+| Seller | Role | Domain | Social role representing an actor who offers Pieces for reuse or resale.
+| Buyer | Role | Domain | Social role representing an actor who browses Listings and initiates contact.
+| Piece | Entity | Domain | A physical clothing item, existing independently of the system’s representation.
+| Listing | Entity | Design | A system-created representation of a Piece made visible for discovery.
+| Listing Published | Event | Domain | Instantaneous domain event marking when a Listing becomes publicly visible.
+| Interest Expressed | Event | Domain | Event occurring when a Buyer initiates contact regarding a Listing.
+| Listing Closed | Event | Domain | Event reflecting that a Listing is no longer available, either due to exchange or withdrawal.
+| Condition Rating | Value Object | Domain | Immutable value representing the assessed quality of a Piece (e.g., scale 1–10).
+| Review | Value Object | Domain | User-generated evaluative artifact created after an offline interaction; not an event itself.
+| Locale | Setting | Domain | Physical or institutional environment where exchanges occur (campus areas, public spaces).
+| Type | Value Object | Domain | Taxonomic clothing classification used to categorize Pieces (e.g., shirts, pants, shoes).
+| rate(Piece, ConditionRating) -> ConditionRating | Action | Design | Operation that evaluates or updates the condition rating of a Piece (pure transformation).
+| publishListing(Piece, Seller, Locale) -> ListingPublished | Action | Design | Action that causes the Listing Published event and results in a new system Listing.
+| expressInterest(Listing, Buyer) -> InterestExpressed | Action | Design | Action that triggers the Interest Expressed event by creating an Interest that references the Buyer and Listing (the Seller is obtained through the Listing, not through a direct structural link).
+| Interest | Entity | Domain | A persistent association created when a buyer shows interest in a listing; the Interest references the Buyer and the Listing involved, with the Seller derived through the Listing.
+| closeListing(Listing, Seller) -> ListingClosed | Action | Design | Action that ends Listing availability and triggers the Listing Closed event.
+|===

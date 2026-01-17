@@ -1,26 +1,16 @@
 {
   "version": "2.0",
-  "projectName": "College Toolbox",
-  "managers": ["Poggecci", "Schutz"],
+  "projectName": "UPRM Hand_Me_Down_Clothing",
+  "managers": ["anthonyharriel", "Alma-pineiro", "jahsyelrojas"],
   "milestones": {
     "Milestone #1": {
-      "startDate": "2024-01-15",
-      "endDate": "2024-02-09",
-      "projectedGroupGrade": 100.0
-    },
-    "Milestone #2": {
-      "startDate": "2024-02-12",
-      "endDate": "2024-03-08",
-      "projectedGroupGrade": 100.0
-    },
-    "Milestone #3": {
-      "startDate": "2024-03-11",
-      "endDate": "2024-04-05",
+      "startDate": "2025-08-25T08:00:00-04:00",
+      "endDate": "2025-09-19T20:00:00-04:00",
       "projectedGroupGrade": 100.0
     }
   },
   "lectureTopicTaskQuota": 4,
   "countOpenIssues": false,
   "sprints": 2,
-  "minTasksPerSprint": 1,
+  "minTasksPerSprint": 1
 }
